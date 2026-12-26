@@ -76,6 +76,6 @@ The GUI allows users to:
 - Specify the groundwater table depth (GWTD).
 - Define soil profiles with different numbers of layers and soil texture combinations.
 - Automatically calculate the thickness of the final soil layer based on the specified groundwater table depth and the thicknesses of the preceding layers.
-- Calculate the effective hydraulic conductivity (Keff) and predict the groundwater evaporation coefficient (Kgw).
+- Predict the groundwater evaporation coefficient (Kgw).
 
 The GUI provides a convenient tool for estimating Kgw under different climatic and soil profile conditions without requiring users to run the original numerical simulations or machine learning scripts.
