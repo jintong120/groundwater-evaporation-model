@@ -1,12 +1,16 @@
-## Dataset Contents
+## Dataset and GUI Contents
+
+The complete simulation dataset and the associated graphical user interface (GUI) application are provided in this repository.
+
+### 1. Simulation Dataset
 
 The complete simulation dataset is provided in the Excel file:
 
-Groundwater_evaporation_coefficient_data.xlsx`
+`Groundwater_evaporation_coefficient_data.xlsx`
 
-The dataset contains 393,216 simulation records and 11 variables. Each record represents one numerical simulation scenario.
+The dataset contains **393,216 simulation records and 11 variables**. Each record represents one numerical simulation scenario.
 
-### Data Description
+#### Data Description
 
 | Variable | Description | Unit / Format |
 |---|---|---|
@@ -22,9 +26,9 @@ The dataset contains 393,216 simulation records and 11 variables. Each record re
 | GWTD | Groundwater table depth | cm |
 | Kgw | Groundwater evaporation coefficient | Dimensionless (-) |
 
-### Soil Texture Codes
+#### Soil Texture Codes
 
-Each soil profile consists of six layers with thicknesses of 20, 40, 80, 120, 200, and 240 cm from top to bottom.
+Each simulated soil profile consists of six layers with thicknesses of 20, 40, 80, 120, 200, and 240 cm from top to bottom.
 
 The soil texture variables use the following abbreviations:
 
@@ -35,7 +39,7 @@ The soil texture variables use the following abbreviations:
 
 The variables `mat1`–`mat6` represent the soil textures assigned to the first through sixth soil layers, respectively.
 
-### Climatic Conditions
+#### Climatic Conditions
 
 Six cities were selected to represent different climatic environments:
 
@@ -48,17 +52,30 @@ Six cities were selected to represent different climatic environments:
 | Shijiazhuang | Semi-arid |
 | Korla | Arid |
 
-The annual precipitation (P) and potential evaporation (PE) values are included in the dataset for each climatic condition.
+The corresponding annual precipitation (P) and potential evaporation (PE) values are included in the dataset for each climatic condition.
 
-### Groundwater Table Depths
+#### Groundwater Table Depths
 
 Sixteen groundwater table depths (GWTDs) were considered:
 
 10, 20, 30, 40, 50, 70, 90, 120, 150, 200, 250, 300, 400, 500, 600, and 700 cm.
 
-### Simulation Scenario Design
+#### Simulation Scenario Design
 
-The dataset covers 393,216 combinations:
+The dataset covers a total of **393,216 simulation scenarios**, generated from the following combinations:
 
 16 groundwater table depths × 6 climatic conditions × 4⁶ soil texture combinations = 393,216 scenarios.
 
+### 2. Graphical User Interface (GUI)
+
+A graphical user interface (GUI) application is also provided in this repository to facilitate the practical application of the developed CatBoost prediction model.
+
+The GUI allows users to:
+
+- Select a climatic condition or use the All-Climate model.
+- Specify the groundwater table depth (GWTD).
+- Define soil profiles with different numbers of layers and soil texture combinations.
+- Automatically calculate the thickness of the final soil layer based on the specified groundwater table depth and the thicknesses of the preceding layers.
+- Calculate the effective hydraulic conductivity (Keff) and predict the groundwater evaporation coefficient (Kgw).
+
+The GUI provides a convenient tool for estimating Kgw under different climatic and soil profile conditions without requiring users to run the original numerical simulations or machine learning scripts.
