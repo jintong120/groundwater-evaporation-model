@@ -79,3 +79,5 @@ The GUI allows users to:
 - Predict the groundwater evaporation coefficient (Kgw).
 
 The GUI provides a convenient tool for estimating Kgw under different climatic and soil profile conditions without requiring users to run the original numerical simulations or machine learning scripts.
+
+For Windows users, a standalone executable is available on the **Releases** page (`KgwPredictor.zip`). Extract it and double-click `KgwPredictor.exe`; no Python installation is required.
